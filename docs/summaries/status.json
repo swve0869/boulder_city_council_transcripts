@@ -1,11 +1,3 @@
 {
- "awaiting": [
-  {
-   "city": "boulder",
-   "video_id": "v8fwjbvHkKg",
-   "title": "December 3, 2026 City Council Meeting",
-   "date": "2026-12-03",
-   "waiting_for": "captions"
-  }
- ]
+ "awaiting": []
 }

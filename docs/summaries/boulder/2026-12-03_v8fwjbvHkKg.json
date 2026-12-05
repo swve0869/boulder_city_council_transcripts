@@ -1,0 +1,166 @@
+{
+  "Title": "December 3, 2026 City Council Meeting (Regular business meeting following swearing-in and 2026 election canvass)",
+  "Overview": "The council swore in newly elected and reelected members, canvassed and approved the November 3, 2026 election returns, and selected Benjamin as mayor pro tem for 2027. After extensive open comment on topics including small cell towers, Gaza, the Fort Chambers site, and housing, the council approved the consent agenda including the 2025 annual comprehensive financial report, adopted budget ordinance 8789 (second adjustment to base), and designated the Moment House and Swisser House as individual landmarks. Council also agreed by consensus to direct staff to research rental license data and legal options for restricting rentals, with the work to be scoped ahead of the retreat.",
+  "Tags": [
+    "council-governance",
+    "elections",
+    "budget",
+    "housing",
+    "historic-preservation",
+    "public-comment"
+  ],
+  "Topics": [
+    {
+      "Topic1": {
+        "Title": "Swearing-in and reconvening as council",
+        "Summary": "The mayor and council members were sworn in after the 2026 election, with the mayor, five council members, and Sam Fugqua and Jill Grano taking their oaths. The council then recessed and reconvened for the business meeting.",
+        "related_timestamps": [
+          23.84,
+          404.0
+        ],
+        "Tags": [
+          "elections",
+          "council-governance"
+        ]
+      }
+    },
+    {
+      "Topic2": {
+        "Title": "Canvass and approval of 2026 election returns",
+        "Summary": "Council members not on the ballot served as the general canvassing board, with Benjamin chairing after a vote of Benjamin and Kaplan. The board reviewed turnout, mayoral and council results, and ballot measures 2J, 2K, 2L, and 2M, and then approved the election returns.",
+        "related_timestamps": [
+          1709.2,
+          2294.4
+        ],
+        "Tags": [
+          "elections"
+        ]
+      }
+    },
+    {
+      "Topic3": {
+        "Title": "Mayor pro tem designation for 2027",
+        "Summary": "Council member Benjamin was designated mayor pro tem for 2027 through the random selection process under council rules, as the longest-serving member who had not previously held the role. Former mayor pro tem Winer was thanked for her service.",
+        "related_timestamps": [
+          2296.96,
+          2390.64
+        ],
+        "Tags": [
+          "council-governance"
+        ]
+      }
+    },
+    {
+      "Topic4": {
+        "Title": "Open comment period",
+        "Summary": "Twelve residents spoke on topics including small cell wireless towers and permit errors, office return-to-work and a city survey error, Gaza and divestment, the closure of the Bridge House Ready to Work program, the Fort Chambers site and the San Creek massacre, city finances and the 2K bond, and short-term rental impacts on neighborhoods. Staff responded that small cell litigation is pending, that the Fort Chambers interpretive plan will return to council, and that the botanical garden proposal can proceed with staff.",
+        "related_timestamps": [
+          2499.52,
+          4244.719
+        ],
+        "Tags": [
+          "public-comment",
+          "homelessness",
+          "historic-preservation",
+          "intergovernmental",
+          "budget",
+          "housing"
+        ]
+      }
+    },
+    {
+      "Topic5": {
+        "Title": "2025 Annual Comprehensive Financial Report and auditor review",
+        "Summary": "The CFO and audit subcommittee member David Gross presented the 2025 annual comprehensive financial report, which received a clean, unqualified audit opinion with no deficiencies or material weaknesses. The report was delayed by a change in ERP system, auditor, and controller, and the audit committee unanimously recommended acceptance. Council approved it as part of the consent agenda.",
+        "related_timestamps": [
+          5184.96,
+          5737.6
+        ],
+        "Tags": [
+          "budget",
+          "council-governance"
+        ]
+      }
+    },
+    {
+      "Topic6": {
+        "Title": "Consent agenda approval",
+        "Summary": "Council approved consent agenda items 4A through 4F unanimously, including acceptance of the 2025 annual comprehensive financial report. The motion passed on a roll call vote.",
+        "related_timestamps": [
+          5742.4,
+          5802.4
+        ],
+        "Tags": [
+          "budget",
+          "council-governance"
+        ]
+      }
+    },
+    {
+      "Topic7": {
+        "Title": "Public hearing and adoption of Ordinance 8789 (second adjustment to base)",
+        "Summary": "Staff presented the second adjustment to base, totaling about $7.4 million, funded from fund balance, unbudgeted revenue, and mid-year grants, including reimbursements for Goose Creek property acquisition and wildland fire overtime. No members of the public spoke, and council adopted the emergency ordinance unanimously after the mayor pro tem's question about the fund balance target.",
+        "related_timestamps": [
+          5842.0,
+          6704.48
+        ],
+        "Tags": [
+          "budget",
+          "taxes-fees"
+        ]
+      }
+    },
+    {
+      "Topic8": {
+        "Title": "Landmark designation of the Moment House (Ordinance 8787)",
+        "Summary": "Staff presented the historic significance of the 2385 Panorama Avenue house designed by Charles Hartling in 1966, which will become Boulder's 225th individual landmark. The council recessed until the owner arrived, and the owner described the home's history and restoration. Council unanimously adopted Ordinance 8787.",
+        "related_timestamps": [
+          6709.76,
+          8244.96
+        ],
+        "Tags": [
+          "historic-preservation"
+        ]
+      }
+    },
+    {
+      "Topic9": {
+        "Title": "Landmark designation of the Swisser House (Ordinance 8788)",
+        "Summary": "Staff presented the 1512 Mariposa Avenue house, part of the Floral Park Historic District and designed by Huntington Jones and Hunter in 1940, which will become Boulder's 226th individual landmark. The owner described her plans to restore the house and keep its shared courtyard and boulder. Council unanimously adopted Ordinance 8788.",
+        "related_timestamps": [
+          8281.04,
+          9301.12
+        ],
+        "Tags": [
+          "historic-preservation"
+        ]
+      }
+    },
+    {
+      "Topic10": {
+        "Title": "Direction to research rental license restrictions (Item 9A)",
+        "Summary": "Council member Winer requested a notice of three exploring legal options for restricting rental licenses by geography or saturation limits. Council member Shuhart proposed research into institutional ownership of rental housing and legal options for treating large portfolio owners differently. Council supported both requests by consensus, with the work to be scoped ahead of the early March retreat.",
+        "related_timestamps": [
+          9315.04,
+          10106.72
+        ],
+        "Tags": [
+          "housing",
+          "zoning",
+          "council-governance"
+        ]
+      }
+    },
+    {
+      "Topic11": {
+        "Title": "Meeting adjournment",
+        "Summary": "Council held brief closing remarks welcoming the new members and adjourned the meeting at 7:52 p.m.",
+        "related_timestamps": [
+          10106.72,
+          10131.279
+        ],
+        "Tags": []
+      }
+    }
+  ]
+}
